@@ -43,5 +43,5 @@
 
 ## Deployed Link
 
-Access the live site here: [Razorpay Clone Deployment](<add-your-deployment-link-here>)
+Access the live site here: [Razorpay Clone Deployment](https://endearing-seahorse-d38234.netlify.app/)
 
